@@ -30,7 +30,7 @@ static const wchar_t* ARCH = L"x64";
 // Update signing key (Ed25519, base64). The private half is the AMIKEY_UPDATE_KEY secret the CI signs with.
 static const char* PUBKEY_B64 = "RyolujoqwifZJS4jCrQxtJxtLgbcBa8jhZuP5mcB5DI=";
 // The newest GitHub release carries amiKey-update-<arch>.txt; "latest/download" always points at it.
-static const wchar_t* DEFAULT_MANIFEST = L"https://github.com/O365ServeronMS/amiKey/releases/latest/download/amiKey-update-";
+static const wchar_t* DEFAULT_MANIFEST = L"https://github.com/tunhan9x/amiKey/releases/latest/download/amiKey-update-";
 
 struct Release { std::wstring version, url, signature; unsigned long long length = 0; };
 static HWND _owner;

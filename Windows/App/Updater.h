@@ -1,4 +1,4 @@
-// Updates from the newest GitHub release of O365ServeronMS/amiKey: its amiKey-update-<arch>.txt names the version,
+// Updates from the newest GitHub release of tunhan9x/amiKey: its amiKey-update-<arch>.txt names the version,
 // the installer and an Ed25519 signature (made by the CI with the AMIKEY_UPDATE_KEY secret) over the version and file.
 // Checks daily when "Tự động cập nhật" is on, downloads and verifies the installer, and installs it
 // when amiKey quits (or at the next launch). "Kiểm tra cập nhật…" checks now and asks.

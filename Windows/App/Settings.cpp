@@ -465,7 +465,7 @@ static LRESULT CALLBACK mainProc(HWND h, UINT msg, WPARAM wp, LPARAM lp) {
         case C_LOGIN: prefs::setLaunchAtLogin(toggleOn(c)); setToggle(c, prefs::launchAtLogin()); break;
         case C_UPDATE: prefs::setInt(L"AutoUpdate", toggleOn(c)); break;
         case C_CHECKUPDATE: if (HWND tray = FindWindowW(L"amiKeyTray", nullptr)) updater::checkNow(tray); break;   // the tray window shows the result
-        case C_FEEDBACK: ShellExecuteW(nullptr, L"open", L"https://github.com/O365ServeronMS/amiKey/issues/new", nullptr, nullptr, SW_SHOWNORMAL); break;
+        case C_FEEDBACK: ShellExecuteW(nullptr, L"open", L"https://github.com/tunhan9x/amiKey/issues/new", nullptr, nullptr, SW_SHOWNORMAL); break;
         }
         return 0; }
     case WM_REBUILD: buildMain(); return 0;
@@ -710,7 +710,7 @@ static const Credit ACK_WORDS[] = {
     {L"HPLT v2", L"High Performance Language Technologies", L"CC0", L"https://hplt-project.org"},
     {L"MADLAD-400", L"Google", L"ODC-By 1.0", L"https://huggingface.co/datasets/allenai/MADLAD-400"},
     {L"Reddit comments", L"tensorshield/reddit_dataset_157", L"MIT", L"https://huggingface.co/datasets/tensorshield/reddit_dataset_157"},
-    {L"Vietnamese forums and reader comments", L"VnExpress, Tuổi Trẻ, Tinhte, Otofun, Dạy Nhau Học", L"word statistics", L"https://github.com/O365ServeronMS/amiKey/blob/main/ACKNOWLEDGEMENTS.md"},
+    {L"Vietnamese forums and reader comments", L"VnExpress, Tuổi Trẻ, Tinhte, Otofun, Dạy Nhau Học", L"word statistics", L"https://github.com/tunhan9x/amiKey/blob/main/ACKNOWLEDGEMENTS.md"},
     {L"Emoji names and keywords (CLDR)", L"Unicode, Inc.", L"Unicode License v3", L"https://cldr.unicode.org"},
     {L"Emojibase", L"Miles Johnson", L"MIT", L"https://emojibase.dev"},
 };
@@ -809,7 +809,7 @@ static LRESULT CALLBACK aboutProc(HWND h, UINT msg, WPARAM wp, LPARAM lp) {
             {{L"Dựa trên ", L"", fSmall, SECONDARY}, {L"Vikey", L"https://github.com/tonyminibot/Vikey", fSmall, ACCENT}, {L" của Tony Dinh và ", L"", fSmall, SECONDARY}, {L"OpenKey", L"https://github.com/tuyenvm/OpenKey", fSmall, ACCENT}, {L" của Tuyen Mai", L"", fSmall, SECONDARY}},
             {{L"Mã nguồn mở theo giấy phép GPL-3.0", L"", fSmall, SECONDARY}},
             {},
-            {{L"GitHub", L"https://github.com/O365ServeronMS/amiKey", fSmall, ACCENT}, {L"  ·  ", L"", fSmall, SECONDARY}, {L"Ghi nhận", L"ack:", fSmall, ACCENT}}};
+            {{L"GitHub", L"https://github.com/tunhan9x/amiKey", fSmall, ACCENT}, {L"  ·  ", L"", fSmall, SECONDARY}, {L"Ghi nhận", L"ack:", fSmall, ACCENT}}};
         for (auto& l : lines) { if (l.empty()) { y += 8; continue; } y += drawSegs(mem, l, 0, y, rc.right, true, _aboutLinks) + 1; }
         BitBlt(dc, 0, 0, rc.right, rc.bottom, mem, 0, 0, SRCCOPY); SelectObject(mem, old); DeleteObject(bmp); DeleteDC(mem);
         EndPaint(h, &ps); return 0; }

@@ -37,7 +37,7 @@ No reproduction label is added when no attempt was made, for example when it nee
    spam, or not about amiKey.
 3. Otherwise add the `area:` labels and `correctness` or `taste`.
 4. Try to reproduce bugs with low to medium effort, on the **released** build from
-   [Releases](https://github.com/O365ServeronMS/amiKey/releases), for example in a Windows virtual machine. Reading
+   [Releases](https://github.com/tunhan9x/amiKey/releases), for example in a Windows virtual machine. Reading
    the current code to confirm a reported cause also counts. Add `reproducible` or `not-reproducible` only after an
    actual attempt; without one, leave the reproduction label off.
 5. When something is missing (version, steps, which app), ask the reporter in a comment, in the language they wrote in.

@@ -704,7 +704,7 @@ He approved Otto's suggested cuts and added: "gõ tắt: remove".
 **Decisions**
 
 - **Name.**
-  - Repo: O365ServeronMS/amiKey.
+  - Repo: tunhan9x/amiKey (moved from O365ServeronMS/amiKey on 2026-12-29).
   - App: amiKey.
   - Bundle ID: com.devuap.amikey.
   - Core: amiKeyCore.

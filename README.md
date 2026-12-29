@@ -9,7 +9,7 @@ Made by ami. Free and open source under GPL-3.0.
 
 ## Download
 
-Get the installer from [Releases](https://github.com/O365ServeronMS/amiKey/releases/latest):
+Get the installer from [Releases](https://github.com/tunhan9x/amiKey/releases/latest):
 
 - `amiKey-<version>-x64-Setup.exe` for most PCs (Intel/AMD), `amiKey-<version>-arm64-Setup.exe` for Windows on ARM.
 - `amiKey-<version>-<arch>-portable.zip` runs without installing.
